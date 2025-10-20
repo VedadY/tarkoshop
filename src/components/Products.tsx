@@ -67,11 +67,11 @@ const Products: React.FC = () => {
             مجموعه محصولات ما
           </h2>
           <p className="text-lg text-slate-300 max-w-3xl mx-auto">
-            ما در تارکو شاپ مجموعه‌ای از بهترین سنگ‌های قیمتی را برای شما فراهم کرده‌ایم. 
-             در اینجا می‌توانید انواع مختلف سنگ‌ها را مشاهده کنید.
+            ما در تارکو شاپ مجموعه‌ای از بهترین سنگ‌های قیمتی را برای شما فراهم کرده‌ایم.
+            در اینجا می‌توانید انواع مختلف سنگ‌ها را مشاهده کنید.
           </p>
         </div>
-        
+
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {products.map(product => (
             <ProductCard
@@ -86,11 +86,8 @@ const Products: React.FC = () => {
             />
           ))}
         </div>
-        
+
         <div className="mt-16 text-center">
-          {/* <p className="text-slate-300 mb-6">
-            Looking for a specific variety or larger quantities?
-          </p> */}
           <a
             href="#contact"
             className="inline-block px-8 py-3 rounded-full bg-teal-500 hover:bg-teal-600 text-white font-medium 

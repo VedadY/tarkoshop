@@ -1,6 +1,7 @@
 import { FaTelegramPlane, FaWhatsapp, FaInstagram } from 'react-icons/fa'; // Add these imports
 
 const Footer: React.FC = () => {
+  const currentYear = new Date().getFullYear();
   return (
     <footer className="bg-slate-900 text-white" dir='rtl'>
       <div className="border-t border-slate-700 flex flex-col md:flex-row justify-between items-center">
@@ -77,21 +78,16 @@ const Footer: React.FC = () => {
                 />
               </a>
             </div>
-
           </div>
-
+          
         </div>
-
-        {/* <div className="border-t border-slate-700 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
-          <p className="text-slate-300 text-sm">
-            &copy; {year} AzureTurquoise. All rights reserved.
-          </p>
-          <div className="mt-4 md:mt-0">
-            <p className="text-slate-400 text-xs">
-              Photos provided by Pexels
-            </p>
+        <div className="border-t border-gray-700/50 mt-12 pt-8 flex flex-col md:flex-row justify-center items-center" >
+          <div className="flex items-center gap-2 text-gray-300 mb-4 md:mb-0" dir='ltr'>
+            <span>Made with</span>
+            <span>LOVE</span>
+            <span>by <a href="https://www.vedadweb.ir" className='text-[#10baa7]'>VedadWeb</a> © {currentYear}</span>
           </div>
-        </div> */}
+        </div>
       </div>
     </footer>
   );

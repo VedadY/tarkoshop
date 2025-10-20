@@ -10,7 +10,7 @@ import { CartProvider } from './contexts/CartContext';
 
 function App() {
   return (
-<CartProvider>
+    <CartProvider>
       <div className="min-h-screen bg-white dark:bg-slate-900 text-slate-900 dark:text-white transition-colors duration-300 font-elmessiri">
         <Navbar />
         <main>
@@ -21,7 +21,7 @@ function App() {
         </main>
         <Footer />
       </div>
-      </CartProvider>
+    </CartProvider>
 
   );
 }

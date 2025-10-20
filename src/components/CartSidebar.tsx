@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { X, Pencil, Trash2, Plus, Minus } from 'lucide-react';
+import React from 'react';
+import { X, Trash2, Plus, Minus } from 'lucide-react';
 import { useCart, CartItem } from '../contexts/CartContext';
 
 interface CartSidebarProps {
@@ -9,18 +9,6 @@ interface CartSidebarProps {
 
 const CartSidebar: React.FC<CartSidebarProps> = ({ isOpen, onClose }) => {
     const { cart, updateCartItem, removeFromCart } = useCart();
-    const [editingId, setEditingId] = useState<string | null>(null);
-    const [editKg, setEditKg] = useState<number>(0.5);
-
-    const handleEdit = (item: CartItem) => {
-        setEditingId(item.id);
-        setEditKg(item.kg);
-    };
-
-    const handleSave = (item: CartItem) => {
-        updateCartItem(item.id, editKg);
-        setEditingId(null);
-    };
 
     const handleIncrease = (item: CartItem) => {
         updateCartItem(item.id, Math.round((item.kg + 0.5) * 2) / 2);
@@ -39,7 +27,7 @@ const CartSidebar: React.FC<CartSidebarProps> = ({ isOpen, onClose }) => {
     );
 
     const handlePlaceOrder = () => {
-         onClose();
+        onClose();
     };
 
     return (
@@ -114,12 +102,12 @@ const CartSidebar: React.FC<CartSidebarProps> = ({ isOpen, onClose }) => {
                         </span>
                     </div>
                     <a href="/#contact">
-                    <button
-                    onClick={handlePlaceOrder}
-                        className="w-full py-3 rounded-md bg-teal-500 hover:bg-teal-600 text-white font-bold text-lg transition-colors duration-200"
-                    >
-                        ثبت سفارش
-                    </button>
+                        <button
+                            onClick={handlePlaceOrder}
+                            className="w-full py-3 rounded-md bg-teal-500 hover:bg-teal-600 text-white font-bold text-lg transition-colors duration-200"
+                        >
+                            ثبت سفارش
+                        </button>
                     </a>
                 </div>
             )}

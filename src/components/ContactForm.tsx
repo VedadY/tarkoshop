@@ -21,21 +21,6 @@ const ContactForm: React.FC = () => {
     0
   );
 
-  // Build order summary
-  // const orderSummary = () => {
-  //   if (!cart.length) return "سبد خرید شما خالی است.";
-  //   let lines = cart.map(
-  //     (item, idx) =>
-  //       `${idx + 1}. ${item.name} - ${item.kg} کیلوگرم - ${(item.kg * item.pricePerKg).toLocaleString('fa-IR', { maximumFractionDigits: 2 })} میلیون تومان`
-  //   );
-  //   lines.push(`جمع کل: ${totalPrice.toLocaleString('fa-IR', { maximumFractionDigits: 2 })} میلیون تومان`);
-  //   return lines.join('\n');
-  // };
-
-  // // Helper to build message text
-  // const buildMessage = () =>
-  //   `سفارش:\n${orderSummary()}\n\nنام: ${form.name}\nتلفن: ${form.phone}\nایمیل: ${form.email}\nشرکت: ${form.company}\nپیام: ${form.message}`;
-
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
   ) => {
@@ -44,7 +29,6 @@ const ContactForm: React.FC = () => {
       [e.target.name]: e.target.value,
     });
   };
-
 
   return (
     <section id="contact" className="py-24 bg-slate-900">
@@ -140,7 +124,7 @@ const ContactForm: React.FC = () => {
 
               <div className="mb-6">
                 <label htmlFor="message" className="block text-sm font-medium text-slate-300 mb-2">
-                  پیام شما 
+                  پیام شما
                 </label>
                 {/* Order summary above the textarea */}
                 <div className="bg-slate-700 text-slate-200 rounded p-3 mb-3 whitespace-pre-line text-sm">
@@ -238,62 +222,62 @@ const ContactForm: React.FC = () => {
               </h3>
               <div className="space-y-6">
                 <div className="flex items-start">
-                    <div className="flex-shrink-0">
-                      <Mail className="h-6 w-6 text-teal-500" />
-                    </div>
-                    <div className="mr-4">
-                      <h4 className="text-lg font-semibold text-white">
-                        ایمیل
-                      </h4>
-                      <a
-                        href="mailto:tarkoshopp@gmail.com"
-                        className="text-slate-300 hover:text-teal-400"
-                      >
-                       tarkoshop@gmail.com
-                      </a>
-                    </div>
+                  <div className="flex-shrink-0">
+                    <Mail className="h-6 w-6 text-teal-500" />
+                  </div>
+                  <div className="mr-4">
+                    <h4 className="text-lg font-semibold text-white">
+                      ایمیل
+                    </h4>
+                    <a
+                      href="mailto:tarkoshopp@gmail.com"
+                      className="text-slate-300 hover:text-teal-400"
+                    >
+                      tarkoshop@gmail.com
+                    </a>
+                  </div>
+                </div>
+
+                <div className="flex items-start">
+                  <div className="flex-shrink-0">
+                    <Phone className="h-6 w-6 text-teal-500" />
+                  </div>
+                  <div className="mr-4">
+                    <h4 className="text-lg font-semibold text-white">
+                      تلفن تماس
+                    </h4>
+                    <a
+                      href="tel:+989981164725"
+                      className="text-slate-300 hover:text-teal-400"
+                    >
+                      09123456789
+                    </a>
+                    <br />
+                    <a
+                      href="tel:+989981364719"
+                      className="text-slate-300 hover:text-teal-400"
+                    >
+                      09123456789
+                    </a>
                   </div>
 
-                  <div className="flex items-start">
-                    <div className="flex-shrink-0">
-                      <Phone className="h-6 w-6 text-teal-500" />
-                    </div>
-                    <div className="mr-4">
-                      <h4 className="text-lg font-semibold text-white">
-                        تلفن تماس
-                      </h4>
-                      <a
-                        href="tel:+989981164725"
-                        className="text-slate-300 hover:text-teal-400"
-                      >
-                       09123456789
-                      </a>
-                      <br />
-                      <a
-                        href="tel:+989981364719"
-                        className="text-slate-300 hover:text-teal-400"
-                      >
-                       09123456789
-                      </a>
-                    </div>
-                    
+                </div>
+                <div className="flex items-start">
+                  <div className="flex-shrink-0">
+                    <MapPin className="h-6 w-6 text-teal-500" />
                   </div>
-                   <div className="flex items-start">
-                    <div className="flex-shrink-0">
-                      <MapPin className="h-6 w-6 text-teal-500" />
-                    </div>
-                    <div className="mr-4">
-                      <h4 className="text-lg font-semibold text-white">
-                        آدرس
-                      </h4>
-                      <a
-                        href="tel:+989981164725"
-                        className="text-slate-300 hover:text-teal-400"
-                      >
-                       تهران، خیابان ولیعصر، بالاتر از میدان ونک، کوچه نیلوفر، پلاک ۱۵، طبقه ۲، واحد ۶
-                      </a>
-                    </div>
+                  <div className="mr-4">
+                    <h4 className="text-lg font-semibold text-white">
+                      آدرس
+                    </h4>
+                    <a
+                      href="tel:+989981164725"
+                      className="text-slate-300 hover:text-teal-400"
+                    >
+                      تهران، خیابان ولیعصر، بالاتر از میدان ونک، کوچه نیلوفر، پلاک ۱۵، طبقه ۲، واحد ۶
+                    </a>
                   </div>
+                </div>
               </div>
             </div>
 

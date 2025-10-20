@@ -6,7 +6,7 @@ interface ProductCardProps {
   id: string;
   name: string;
   description: string;
-  price: string; // price per kg in million toman
+  price: string;
   image: string;
   grade: string;
   origin: string;
@@ -151,7 +151,7 @@ const ProductCard: React.FC<ProductCardProps> = ({
             <div>
               <h4 className="text-sm font-medium text-slate-400">مفدار سفارش خود را مشخص کنید</h4>
               <div className="flex items-center justify-end mt-2">
-                 <span className="text-slate-300 mr-2">کیلوگرم</span>
+                <span className="text-slate-300 mr-2">کیلوگرم</span>
                 <button
                   type="button"
                   onClick={handleIncrease}
@@ -173,7 +173,7 @@ const ProductCard: React.FC<ProductCardProps> = ({
                   className="px-3 py-1 bg-slate-500 text-white rounded-md text-lg font-bold hover:bg-slate-600"
                   aria-label="کاهش"
                 >-</button>
-               
+
               </div>
               <div className="mt-3 text-right">
                 <span className="text-sm text-slate-400">قیمت کل:</span>

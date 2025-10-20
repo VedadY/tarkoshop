@@ -29,8 +29,8 @@ const Navbar: React.FC = () => {
   return (
     <>
       <nav className={`fixed py-3 top-0 left-0 right-0 z-50 transition-all duration-300 
-                     ${scrolled ? 'bg-slate-900/90 backdrop-blur-md shadow-md' : 
-                                 'bg-transparent'}`}>
+                     ${scrolled ? 'bg-slate-900/90 backdrop-blur-md shadow-md' :
+          'bg-transparent'}`}>
         <div className="max-w-7xl mx-auto">
           <div className="flex items-center justify-between h-16 mr-[30px]">
             <div className="flex items-center ">
@@ -41,7 +41,7 @@ const Navbar: React.FC = () => {
                       className="absolute inset-0"
                       style={{
                         backgroundImage: "linear-gradient(to left, #4fd1c5, #10b981)",
-                        WebkitMaskImage: "url('/images/main1.png')",       
+                        WebkitMaskImage: "url('/images/main1.png')",
                         WebkitMaskRepeat: "no-repeat",
                         WebkitMaskSize: "contain",
                         WebkitMaskPosition: "center",
@@ -85,7 +85,7 @@ const Navbar: React.FC = () => {
                 )}
               </button>
             </div>
-            
+
             {/* Mobile menu button */}
             <div className="flex md:hidden items-center space-x-4">
               <button
